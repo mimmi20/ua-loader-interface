@@ -32,8 +32,6 @@
     "phpstan/extension-installer": "^1.4.4",
     "phpstan/phpstan": "^2.4.0",
     "phpstan/phpstan-deprecation-rules": "^2.0.7",
-    "phpstan/phpstan-phpunit": "^2.1.11",
-    "phpunit/phpunit": "^13.5.2",
     "rector/rector": "^2.9.6",
     "shipmonk/composer-dependency-analyser": "^1.8.4",
     "shipmonk/dead-code-detector": "^1.6.1",
